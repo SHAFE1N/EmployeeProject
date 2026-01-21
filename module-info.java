@@ -1,0 +1,3 @@
+module EmployeeModule {
+    exports validation;
+}
